@@ -31,4 +31,4 @@ patches:
 # Only an approved PR on this file changes what production runs.
 images:
   - name: ghcr.io/paruff/nodejs-fawkes-path
-    newTag: "2a2247c"
+    newTag: "c9ffe67"
