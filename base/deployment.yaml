@@ -115,7 +115,7 @@ spec:
         fsGroup: 1001
       containers:
         - name: nodejs-fawkes-path
-          image: ghcr.io/paruff/nodejs-fawkes-path:c9ffe67
+          image: ghcr.io/paruff/nodejs-fawkes-path:f94b52c
           imagePullPolicy: Always
           ports:
             - name: http
